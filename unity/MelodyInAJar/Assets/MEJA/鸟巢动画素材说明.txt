@@ -1,0 +1,8 @@
+鸟巢探头动画
+
+正确还原旋律后，场景恢复，小鸟会在左侧鸟巢探头一次。
+默认的 5 张动画图在 Resources/NestAnimation，文件名按 NestFrame1 到 NestFrame5 排序。
+
+替换素材时可以在 Project 窗口选中 SpringPuzzleConfig，在 Inspector 的 Nest Animation Frames 中依次填入 5 张 Sprite。
+为保持鸟巢位置和大小一致，所有动画帧应与 Nest Restored 使用相同的画布尺寸、透明边距和 Sprite 设置。
+留空时使用 Resources/NestAnimation 中的默认素材；修改后不需要重建场景。

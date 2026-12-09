@@ -9,3 +9,17 @@ release/
 *.local
 logs/*
 !logs/.gitkeep
+
+# Unity 导入缓存和本机编辑器状态
+/迁移备份/
+unity/*/[Ll]ibrary/
+unity/*/[Tt]emp/
+unity/*/[Oo]bj/
+unity/*/[Ll]ogs/
+unity/*/[Uu]ser[Ss]ettings/
+unity/*/.vs/
+unity/*/.vscode/
+unity/*/*.csproj
+unity/*/*.sln
+unity/*/*.slnx
+unity/test-results/

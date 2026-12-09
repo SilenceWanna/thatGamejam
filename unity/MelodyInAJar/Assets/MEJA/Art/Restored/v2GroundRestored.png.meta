@@ -1,0 +1,2119 @@
+fileFormatVersion: 2
+guid: 0a366b2a5a1fa467a93059fad7494b5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4477576644656579594
+    second: v2GroundRestored_0
+  - first:
+      213: -3131024596046204384
+    second: v2GroundRestored_1
+  - first:
+      213: -2557168102093077958
+    second: v2GroundRestored_2
+  - first:
+      213: 4661062986712897442
+    second: v2GroundRestored_3
+  - first:
+      213: 4594633047007361296
+    second: v2GroundRestored_4
+  - first:
+      213: -7330551490185602464
+    second: v2GroundRestored_5
+  - first:
+      213: 7021351753399499204
+    second: v2GroundRestored_6
+  - first:
+      213: -3009671150303696373
+    second: v2GroundRestored_7
+  - first:
+      213: -888218619414067997
+    second: v2GroundRestored_8
+  - first:
+      213: -3853967232508718111
+    second: v2GroundRestored_9
+  - first:
+      213: -8713813307368815465
+    second: v2GroundRestored_10
+  - first:
+      213: -7407952456394195054
+    second: v2GroundRestored_11
+  - first:
+      213: -2988149058466577397
+    second: v2GroundRestored_12
+  - first:
+      213: 406258493750155530
+    second: v2GroundRestored_13
+  - first:
+      213: -4195555087459429832
+    second: v2GroundRestored_14
+  - first:
+      213: -937208216100695574
+    second: v2GroundRestored_15
+  - first:
+      213: -5879853984398258038
+    second: v2GroundRestored_16
+  - first:
+      213: 4268648325674588258
+    second: v2GroundRestored_17
+  - first:
+      213: 8640703457981020609
+    second: v2GroundRestored_18
+  - first:
+      213: -4307683280606588333
+    second: v2GroundRestored_19
+  - first:
+      213: -7615222060824277196
+    second: v2GroundRestored_20
+  - first:
+      213: 2933466717846189314
+    second: v2GroundRestored_21
+  - first:
+      213: 5613640822488915343
+    second: v2GroundRestored_22
+  - first:
+      213: 3498254740213787274
+    second: v2GroundRestored_23
+  - first:
+      213: 4033684792482358459
+    second: v2GroundRestored_24
+  - first:
+      213: 8658248426151209512
+    second: v2GroundRestored_25
+  - first:
+      213: 5913706552677669508
+    second: v2GroundRestored_26
+  - first:
+      213: -274708459790138271
+    second: v2GroundRestored_27
+  - first:
+      213: 4955580171768475389
+    second: v2GroundRestored_28
+  - first:
+      213: -6191793194495264029
+    second: v2GroundRestored_29
+  - first:
+      213: 1209966299909035402
+    second: v2GroundRestored_30
+  - first:
+      213: -9144356165803554007
+    second: v2GroundRestored_31
+  - first:
+      213: -8162696282798498952
+    second: v2GroundRestored_32
+  - first:
+      213: -872190947026631049
+    second: v2GroundRestored_33
+  - first:
+      213: 723910246864099381
+    second: v2GroundRestored_34
+  - first:
+      213: -7556287530820891974
+    second: v2GroundRestored_35
+  - first:
+      213: -5840752458805490243
+    second: v2GroundRestored_36
+  - first:
+      213: 8369866915958930231
+    second: v2GroundRestored_37
+  - first:
+      213: -2563662000701960816
+    second: v2GroundRestored_38
+  - first:
+      213: -2727126973517609583
+    second: v2GroundRestored_39
+  - first:
+      213: -374213565479895985
+    second: v2GroundRestored_40
+  - first:
+      213: -1284907849157018058
+    second: v2GroundRestored_41
+  - first:
+      213: -6235384953639937193
+    second: v2GroundRestored_42
+  - first:
+      213: 695826161218626065
+    second: v2GroundRestored_43
+  - first:
+      213: 154290710419721060
+    second: v2GroundRestored_44
+  - first:
+      213: -6010685244935158241
+    second: v2GroundRestored_45
+  - first:
+      213: -5608916654587075680
+    second: v2GroundRestored_46
+  - first:
+      213: 7498450957416311830
+    second: v2GroundRestored_47
+  - first:
+      213: -2303920774115203064
+    second: v2GroundRestored_48
+  - first:
+      213: 8475971648952514482
+    second: v2GroundRestored_49
+  - first:
+      213: 306829723490828380
+    second: v2GroundRestored_50
+  - first:
+      213: -3850594576980541716
+    second: v2GroundRestored_51
+  - first:
+      213: -7578833676553841943
+    second: v2GroundRestored_52
+  - first:
+      213: -2127842627227768469
+    second: v2GroundRestored_53
+  - first:
+      213: 7406032898913906177
+    second: v2GroundRestored_54
+  - first:
+      213: 5578304145279507848
+    second: v2GroundRestored_55
+  - first:
+      213: -4756381787278709691
+    second: v2GroundRestored_56
+  - first:
+      213: -1104303121374979026
+    second: v2GroundRestored_57
+  - first:
+      213: -6224427381721023343
+    second: v2GroundRestored_58
+  - first:
+      213: -7582935558010413098
+    second: v2GroundRestored_59
+  - first:
+      213: -2799856494790033138
+    second: v2GroundRestored_60
+  - first:
+      213: 2893543424699510372
+    second: v2GroundRestored_61
+  - first:
+      213: 838457722046791557
+    second: v2GroundRestored_62
+  - first:
+      213: 3060670252752727571
+    second: v2GroundRestored_63
+  - first:
+      213: 6833790792736688036
+    second: v2GroundRestored_64
+  - first:
+      213: 7536977628287496164
+    second: v2GroundRestored_65
+  - first:
+      213: -7914757639150020359
+    second: v2GroundRestored_66
+  - first:
+      213: 424843365150711332
+    second: v2GroundRestored_67
+  - first:
+      213: -5818045241818636622
+    second: v2GroundRestored_68
+  - first:
+      213: 2298457422325667109
+    second: v2GroundRestored_69
+  - first:
+      213: 919268866160226259
+    second: v2GroundRestored_70
+  - first:
+      213: -632268687792693962
+    second: v2GroundRestored_71
+  - first:
+      213: 3872117539616603326
+    second: v2GroundRestored_72
+  - first:
+      213: 7482921905474213706
+    second: v2GroundRestored_73
+  - first:
+      213: 2832227103297849052
+    second: v2GroundRestored_74
+  - first:
+      213: -618586098307487940
+    second: v2GroundRestored_75
+  - first:
+      213: -7290529475925569083
+    second: v2GroundRestored_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: v2GroundRestored_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 400
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04475f2c3c832e30800000000000000
+      internalID: 4477576644656579594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 330
+        width: 48
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022b7a108bd5c84d0800000000000000
+      internalID: -3131024596046204384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_2
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 365
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3248cbd82d138cd0800000000000000
+      internalID: -2557168102093077958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_3
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 369
+        width: 75
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a75ebe471c6fa040800000000000000
+      internalID: 4661062986712897442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_4
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 368
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019f420b96a63cf30800000000000000
+      internalID: 4594633047007361296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_5
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 369
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ad6c33246a44a90800000000000000
+      internalID: -7330551490185602464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 341
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c97170183ad07160800000000000000
+      internalID: 7021351753399499204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_7
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 344
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a2863e8008b36d0800000000000000
+      internalID: -3009671150303696373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_8
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 355
+        width: 52
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4cfe22fd96ca3f0800000000000000
+      internalID: -888218619414067997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_9
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 370
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e39252a835f38ac0800000000000000
+      internalID: -3853967232508718111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 319
+        width: 99
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794c537f6f0521780800000000000000
+      internalID: -8713813307368815465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_11
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 308
+        width: 51
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f34ab6d7aa13990800000000000000
+      internalID: -7407952456394195054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_12
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 363
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b048e226346f786d0800000000000000
+      internalID: -2988149058466577397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_13
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 331
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0996f692f153a500800000000000000
+      internalID: 406258493750155530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_14
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 317
+        width: 77
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832d56080e466c5c0800000000000000
+      internalID: -4195555087459429832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_15
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 363
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae19dbec71e5ef2f0800000000000000
+      internalID: -937208216100695574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_16
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 325
+        width: 129
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80d6c834ff866ea0800000000000000
+      internalID: -5879853984398258038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_17
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 361
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26856e239094d3b30800000000000000
+      internalID: 4268648325674588258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_18
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 347
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9b27eb302f9e770800000000000000
+      internalID: 8640703457981020609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_19
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 356
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3521e8e11e80834c0800000000000000
+      internalID: -4307683280606588333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_20
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 358
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fc9d202eb415690800000000000000
+      internalID: -7615222060824277196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_21
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 357
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20537ad0074c5b820800000000000000
+      internalID: 2933466717846189314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_22
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 300
+        width: 53
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d5511f598a7ed40800000000000000
+      internalID: 5613640822488915343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_23
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 331
+        width: 70
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ae444d62c4c8030800000000000000
+      internalID: 3498254740213787274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_24
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 350
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb46ec782f68af730800000000000000
+      internalID: 4033684792482358459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_25
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 341
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ae3d9f117482870800000000000000
+      internalID: 8658248426151209512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_26
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 344
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a904a07c4b11250800000000000000
+      internalID: 5913706552677669508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_27
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 290
+        width: 103
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1640a6d7c1a003cf0800000000000000
+      internalID: -274708459790138271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_28
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 350
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfeaa3219e1c5c440800000000000000
+      internalID: 4955580171768475389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_29
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 342
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eabd6725e4521aa0800000000000000
+      internalID: -6191793194495264029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_30
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 343
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85954860f9aac010800000000000000
+      internalID: 1209966299909035402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_31
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 351
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b40ad1488b81180800000000000000
+      internalID: -9144356165803554007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_32
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 305
+        width: 23
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bd4668af648be80800000000000000
+      internalID: -8162696282798498952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_33
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 331
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7768a2a64fa55e3f0800000000000000
+      internalID: -872190947026631049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_34
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 319
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5389999b888db0a00800000000000000
+      internalID: 723910246864099381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_35
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 323
+        width: 95
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba05b0968ca22790800000000000000
+      internalID: -7556287530820891974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_36
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 344
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdc8e7959a71fea0800000000000000
+      internalID: -5840752458805490243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_37
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 296
+        width: 80
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bb6075d9db72470800000000000000
+      internalID: 8369866915958930231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_38
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 325
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d0ef34efa0c6cd0800000000000000
+      internalID: -2563662000701960816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_39
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 323
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195c81e677c472ad0800000000000000
+      internalID: -2727126973517609583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_40
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 329
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c307faeb68ecaf0800000000000000
+      internalID: -374213565479895985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_41
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 334
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e72e17e171b2ee0800000000000000
+      internalID: -1284907849157018058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_42
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 331
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bd970db667779a0800000000000000
+      internalID: -6235384953639937193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_43
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 331
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1122cdcf43218a900800000000000000
+      internalID: 695826161218626065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_44
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 331
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46bc5ba6596242200800000000000000
+      internalID: 154290710419721060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_45
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 326
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1645fe9d91c59ca0800000000000000
+      internalID: -6010685244935158241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_46
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 321
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3a09c15002922b0800000000000000
+      internalID: -5608916654587075680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_47
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 330
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cac72da69df0860800000000000000
+      internalID: 7498450957416311830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_48
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 331
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808683c3344d600e0800000000000000
+      internalID: -2303920774115203064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_49
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 331
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7b81e9e43b0a570800000000000000
+      internalID: 8475971648952514482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_50
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 326
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50c3330204124400800000000000000
+      internalID: 306829723490828380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_51
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 333
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee770132a0ff8ac0800000000000000
+      internalID: -3850594576980541716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_52
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 331
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e29d31fce292d690800000000000000
+      internalID: -7578833676553841943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_53
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69a72287626872e0800000000000000
+      internalID: -2127842627227768469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_54
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 324
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10eae96cea387c660800000000000000
+      internalID: 7406032898913906177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_55
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 320
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d5974a01e1a6d40800000000000000
+      internalID: 5578304145279507848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_56
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 311
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c6d1107ffedfdb0800000000000000
+      internalID: -4756381787278709691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_57
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 323
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cd616792abca0f0800000000000000
+      internalID: -1104303121374979026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_58
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 325
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cbd4656446e99a0800000000000000
+      internalID: -6224427381721023343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_59
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 319
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df5c1e394004c690800000000000000
+      internalID: -7582935558010413098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_60
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 331
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0148fd2a59e429d0800000000000000
+      internalID: -2799856494790033138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_61
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 319
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ea1630a6ee72820800000000000000
+      internalID: 2893543424699510372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_62
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 313
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f38c91bdcc2ab00800000000000000
+      internalID: 838457722046791557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_63
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 322
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e6ee5f06fa97a20800000000000000
+      internalID: 3060670252752727571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_64
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 304
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7c76ed48086de50800000000000000
+      internalID: 6833790792736688036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_65
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 331
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef64266839b89860800000000000000
+      internalID: 7536977628287496164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_66
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 322
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f857238cd1292290800000000000000
+      internalID: -7914757639150020359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_67
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 325
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e5df82ac855e500800000000000000
+      internalID: 424843365150711332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_68
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 330
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be9f3a8da6224fa0800000000000000
+      internalID: -5818045241818636622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_69
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 331
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525d41d09d2c5ef10800000000000000
+      internalID: 2298457422325667109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_70
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 331
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df6e8cc926e1cc00800000000000000
+      internalID: 919268866160226259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_71
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 319
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d93857afab937f0800000000000000
+      internalID: -632268687792693962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_72
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 321
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc386d03668cb530800000000000000
+      internalID: 3872117539616603326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_73
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 305
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4797c9a3dda8d760800000000000000
+      internalID: 7482921905474213706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_74
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 311
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd64d4f6b871e4720800000000000000
+      internalID: 2832227103297849052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_75
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 294
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37236398375a67f0800000000000000
+      internalID: -618586098307487940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2GroundRestored_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1600
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c111fa8116d2da90800000000000000
+      internalID: -7290529475925569083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      v2GroundRestored_0: 4477576644656579594
+      v2GroundRestored_1: -3131024596046204384
+      v2GroundRestored_10: -8713813307368815465
+      v2GroundRestored_11: -7407952456394195054
+      v2GroundRestored_12: -2988149058466577397
+      v2GroundRestored_13: 406258493750155530
+      v2GroundRestored_14: -4195555087459429832
+      v2GroundRestored_15: -937208216100695574
+      v2GroundRestored_16: -5879853984398258038
+      v2GroundRestored_17: 4268648325674588258
+      v2GroundRestored_18: 8640703457981020609
+      v2GroundRestored_19: -4307683280606588333
+      v2GroundRestored_2: -2557168102093077958
+      v2GroundRestored_20: -7615222060824277196
+      v2GroundRestored_21: 2933466717846189314
+      v2GroundRestored_22: 5613640822488915343
+      v2GroundRestored_23: 3498254740213787274
+      v2GroundRestored_24: 4033684792482358459
+      v2GroundRestored_25: 8658248426151209512
+      v2GroundRestored_26: 5913706552677669508
+      v2GroundRestored_27: -274708459790138271
+      v2GroundRestored_28: 4955580171768475389
+      v2GroundRestored_29: -6191793194495264029
+      v2GroundRestored_3: 4661062986712897442
+      v2GroundRestored_30: 1209966299909035402
+      v2GroundRestored_31: -9144356165803554007
+      v2GroundRestored_32: -8162696282798498952
+      v2GroundRestored_33: -872190947026631049
+      v2GroundRestored_34: 723910246864099381
+      v2GroundRestored_35: -7556287530820891974
+      v2GroundRestored_36: -5840752458805490243
+      v2GroundRestored_37: 8369866915958930231
+      v2GroundRestored_38: -2563662000701960816
+      v2GroundRestored_39: -2727126973517609583
+      v2GroundRestored_4: 4594633047007361296
+      v2GroundRestored_40: -374213565479895985
+      v2GroundRestored_41: -1284907849157018058
+      v2GroundRestored_42: -6235384953639937193
+      v2GroundRestored_43: 695826161218626065
+      v2GroundRestored_44: 154290710419721060
+      v2GroundRestored_45: -6010685244935158241
+      v2GroundRestored_46: -5608916654587075680
+      v2GroundRestored_47: 7498450957416311830
+      v2GroundRestored_48: -2303920774115203064
+      v2GroundRestored_49: 8475971648952514482
+      v2GroundRestored_5: -7330551490185602464
+      v2GroundRestored_50: 306829723490828380
+      v2GroundRestored_51: -3850594576980541716
+      v2GroundRestored_52: -7578833676553841943
+      v2GroundRestored_53: -2127842627227768469
+      v2GroundRestored_54: 7406032898913906177
+      v2GroundRestored_55: 5578304145279507848
+      v2GroundRestored_56: -4756381787278709691
+      v2GroundRestored_57: -1104303121374979026
+      v2GroundRestored_58: -6224427381721023343
+      v2GroundRestored_59: -7582935558010413098
+      v2GroundRestored_6: 7021351753399499204
+      v2GroundRestored_60: -2799856494790033138
+      v2GroundRestored_61: 2893543424699510372
+      v2GroundRestored_62: 838457722046791557
+      v2GroundRestored_63: 3060670252752727571
+      v2GroundRestored_64: 6833790792736688036
+      v2GroundRestored_65: 7536977628287496164
+      v2GroundRestored_66: -7914757639150020359
+      v2GroundRestored_67: 424843365150711332
+      v2GroundRestored_68: -5818045241818636622
+      v2GroundRestored_69: 2298457422325667109
+      v2GroundRestored_7: -3009671150303696373
+      v2GroundRestored_70: 919268866160226259
+      v2GroundRestored_71: -632268687792693962
+      v2GroundRestored_72: 3872117539616603326
+      v2GroundRestored_73: 7482921905474213706
+      v2GroundRestored_74: 2832227103297849052
+      v2GroundRestored_75: -618586098307487940
+      v2GroundRestored_76: -7290529475925569083
+      v2GroundRestored_8: -888218619414067997
+      v2GroundRestored_9: -3853967232508718111
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cec3e340662304883909e34e31d4eda9, type: 3}
+  m_Name: GrayboxConfig
+  m_EditorClassIdentifier: Assembly-CSharp::MEJA.V03.GrayboxConfig
+  runMusic: {fileID: 8300000, guid: 7a7428a03bf6341b4aaf27dd3ef955d9, type: 3}
+  lineMaterial: {fileID: 2100000, guid: 3d94380cbe4e94de794e65037e771af4, type: 2}
+  bpm: 120
+  offsetSeconds: 0
+  beatsPerBar: 4
+  durationSeconds: 23.958
+  hitWindowSeconds: 0.16
+  moveSpeed: 2.1
+  nodeLeadSeconds: 3
+  strongBeatTimes:
+  - 0.04
+  - 0.27
+  - 0.53
+  - 0.8
+  - 1.55
+  - 2.02
+  - 3.06
+  - 4.54
+  - 6.01
+  - 6.53
+  - 6.8
+  - 8.02
+  - 8.3
+  - 8.51
+  - 9.05
+  - 9.81
+  - 11.3
+  - 12.01
+  - 12.53
+  - 12.8
+  - 14.01
+  - 14.52
+  - 15.03
+  - 15.77
+  - 17.27
+  - 18.01
+  - 18.26
+  - 18.51
+  - 19.29
+  - 20.02
+  - 20.31
+  - 21.05
+  - 21.55
+  - 22.51
+  undergroundMinPreviewSeconds: 1.5
+  undergroundMinCueSpacingSeconds: 0.5
+  undergroundTravelBufferSeconds: 0.1
+  spectrumGain: 1.25
+  spectrumHeight: 3.2
+  rhythmCameraHeight: 0
+  nodes:
+  - time: 2
+    cueBeatIndex: 0
+    position: {x: 3.6, y: 0.35}
+    radius: 0.8
+    area: 0
+    rhythm: 0
+  - time: 4
+    cueBeatIndex: 2
+    position: {x: 6.2, y: 0.35}
+    radius: 0.8
+    area: 0
+    rhythm: 0
+  - time: 6
+    cueBeatIndex: 5
+    position: {x: 8.799999, y: 0.35}
+    radius: 0.8
+    area: 0
+    rhythm: 0
+  - time: 8
+    cueBeatIndex: 7
+    position: {x: 11.4, y: 0.35}
+    radius: 0.8
+    area: 0
+    rhythm: 0
+  - time: 10
+    cueBeatIndex: 8
+    position: {x: 14, y: 0.35}
+    radius: 0.8
+    area: 0
+    rhythm: 0
+  - time: 14
+    cueBeatIndex: 16
+    position: {x: 12.2, y: -4.65}
+    radius: 0.8
+    area: 1
+    rhythm: 0
+  - time: 15.75
+    cueBeatIndex: 18
+    position: {x: 10.2, y: -4.65}
+    radius: 0.8
+    area: 1
+    rhythm: 1
+  - time: 17
+    cueBeatIndex: 20
+    position: {x: 8.2, y: -4.65}
+    radius: 0.8
+    area: 1
+    rhythm: 0
+  - time: 18.5
+    cueBeatIndex: 23
+    position: {x: 6.2, y: -4.65}
+    radius: 0.8
+    area: 1
+    rhythm: 0
+  - time: 20
+    cueBeatIndex: 25
+    position: {x: 4.2, y: -4.65}
+    radius: 0.8
+    area: 1
+    rhythm: 0
+  - time: 22
+    cueBeatIndex: 29
+    position: {x: 2.45, y: -4.65}
+    radius: 0.8
+    area: 1
+    rhythm: 0
+  surfacePoints:
+  - {x: 0, y: 0}
+  - {x: 0.464516, y: 0}
+  - {x: 0.929032, y: 0}
+  - {x: 1.39355, y: 0}
+  - {x: 1.85807, y: 0}
+  - {x: 2.32258, y: 0}
+  - {x: 2.7871, y: 0}
+  - {x: 3.25161, y: 0}
+  - {x: 3.71613, y: 0}
+  - {x: 4.18065, y: 0}
+  - {x: 4.64516, y: 0}
+  - {x: 5.10968, y: 0}
+  - {x: 5.57419, y: 0}
+  - {x: 6.03871, y: 0}
+  - {x: 6.50323, y: 0}
+  - {x: 6.96774, y: 0}
+  - {x: 7.43226, y: 0}
+  - {x: 7.89677, y: 0}
+  - {x: 8.36129, y: 0}
+  - {x: 8.82581, y: 0}
+  - {x: 9.29032, y: 0}
+  - {x: 9.75484, y: 0}
+  - {x: 10.2194, y: 0}
+  - {x: 10.6839, y: 0}
+  - {x: 11.1484, y: 0}
+  - {x: 11.6129, y: 0}
+  - {x: 12.0774, y: 0}
+  - {x: 12.5419, y: 0}
+  - {x: 13.0065, y: 0}
+  - {x: 13.471, y: 0}
+  - {x: 13.9355, y: 0}
+  - {x: 14.4, y: 0}
+  undergroundPoints:
+  - {x: 0, y: -5}
+  - {x: 0.464516, y: -5}
+  - {x: 0.929032, y: -5}
+  - {x: 1.39355, y: -5}
+  - {x: 1.85807, y: -5}
+  - {x: 2.32258, y: -5}
+  - {x: 2.7871, y: -5}
+  - {x: 3.25161, y: -5}
+  - {x: 3.71613, y: -5}
+  - {x: 4.18065, y: -5}
+  - {x: 4.64516, y: -5}
+  - {x: 5.10968, y: -5}
+  - {x: 5.57419, y: -5}
+  - {x: 6.03871, y: -5}
+  - {x: 6.50323, y: -5}
+  - {x: 6.96774, y: -5}
+  - {x: 7.43226, y: -5}
+  - {x: 7.89677, y: -5}
+  - {x: 8.36129, y: -5}
+  - {x: 8.82581, y: -5}
+  - {x: 9.29032, y: -5}
+  - {x: 9.75484, y: -5}
+  - {x: 10.2194, y: -5}
+  - {x: 10.6839, y: -5}
+  - {x: 11.1484, y: -5}
+  - {x: 11.6129, y: -5}
+  - {x: 12.0774, y: -5}
+  - {x: 12.5419, y: -5}
+  - {x: 13.0065, y: -5}
+  - {x: 13.471, y: -5}
+  - {x: 13.9355, y: -5}
+  - {x: 14.4, y: -5}
+  switchX: 14.4
+  switchRadius: 1.3
+  voices:
+  - label: "\u53F6\u5B50"
+    clip: {fileID: 8300000, guid: 748fdf0bd2b8d40dab9ba01d51f4317d, type: 3}
+    volume: 1
+    keyNumber: 1
+    defaultPreset: 0
+  - label: "\u82B1"
+    clip: {fileID: 8300000, guid: 3c9a235f03cac4c6f87ae060fa770673, type: 3}
+    volume: 1
+    keyNumber: 2
+    defaultPreset: 0
+  - label: "\u6C34\u6EF4"
+    clip: {fileID: 8300000, guid: 98f333c550f044854bc768a6724c6714, type: 3}
+    volume: 1
+    keyNumber: 3
+    defaultPreset: 0
+  - label: "\u77F3\u5934"
+    clip: {fileID: 8300000, guid: cdb93d21e81044698886127ada68338c, type: 3}
+    volume: 1
+    keyNumber: 4
+    defaultPreset: 0
+  difficulties:
+  - tier: 0
+    allowedRhythms: 0000000001000000
+    voiceCount: 1
+    hintLimit: 3
+  - tier: 1
+    allowedRhythms: 000000000100000002000000
+    voiceCount: 2
+    hintLimit: 2
+  - tier: 2
+    allowedRhythms: 000000000100000002000000030000000400000005000000
+    voiceCount: 4
+    hintLimit: 1

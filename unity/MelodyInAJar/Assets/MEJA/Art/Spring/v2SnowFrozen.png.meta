@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 4504cd459c1d14e0a8a6064c6f20809e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4764003453486276823
+    second: v2SnowFrozen_0
+  - first:
+      213: -1302705133587246136
+    second: v2SnowFrozen_1
+  - first:
+      213: -2480200214853014355
+    second: v2SnowFrozen_2
+  - first:
+      213: 8787869084151071692
+    second: v2SnowFrozen_3
+  - first:
+      213: 1805863395396178633
+    second: v2SnowFrozen_4
+  - first:
+      213: 2244343147500200854
+    second: v2SnowFrozen_5
+  - first:
+      213: 7733623308577850208
+    second: v2SnowFrozen_6
+  - first:
+      213: -4883362597790063390
+    second: v2SnowFrozen_7
+  - first:
+      213: 2603553561802511373
+    second: v2SnowFrozen_8
+  - first:
+      213: -575365060296300040
+    second: v2SnowFrozen_9
+  - first:
+      213: -5129244953840846482
+    second: v2SnowFrozen_10
+  - first:
+      213: 5462139034622194055
+    second: v2SnowFrozen_11
+  - first:
+      213: 1164783828095102805
+    second: v2SnowFrozen_12
+  - first:
+      213: -653530338919076362
+    second: v2SnowFrozen_13
+  - first:
+      213: -169110467496970243
+    second: v2SnowFrozen_14
+  - first:
+      213: 3642410049822712664
+    second: v2SnowFrozen_15
+  - first:
+      213: 5044460801749621184
+    second: v2SnowFrozen_16
+  - first:
+      213: 6518559001342533857
+    second: v2SnowFrozen_17
+  - first:
+      213: -6817857546935381887
+    second: v2SnowFrozen_18
+  - first:
+      213: -8551187330747618573
+    second: v2SnowFrozen_19
+  - first:
+      213: 1405950708729449836
+    second: v2SnowFrozen_20
+  - first:
+      213: -8913211955839074872
+    second: v2SnowFrozen_21
+  - first:
+      213: -5186678710940689604
+    second: v2SnowFrozen_22
+  - first:
+      213: 3564521512124785045
+    second: v2SnowFrozen_23
+  - first:
+      213: 8704388990207978250
+    second: v2SnowFrozen_24
+  - first:
+      213: 4185102908916595546
+    second: v2SnowFrozen_25
+  - first:
+      213: 5430791676383396510
+    second: v2SnowFrozen_26
+  - first:
+      213: -9118627839736287722
+    second: v2SnowFrozen_27
+  - first:
+      213: 8501559948023878002
+    second: v2SnowFrozen_28
+  - first:
+      213: -4473863592513470666
+    second: v2SnowFrozen_29
+  - first:
+      213: -3104710012881407253
+    second: v2SnowFrozen_30
+  - first:
+      213: -7425234969269255393
+    second: v2SnowFrozen_31
+  - first:
+      213: 8912980285267877997
+    second: v2SnowFrozen_32
+  - first:
+      213: 680904638980463727
+    second: v2SnowFrozen_33
+  - first:
+      213: -6994615545521009762
+    second: v2SnowFrozen_34
+  - first:
+      213: 9105868889582478609
+    second: v2SnowFrozen_35
+  - first:
+      213: -1082869143419939400
+    second: v2SnowFrozen_36
+  - first:
+      213: 8850979478944651639
+    second: v2SnowFrozen_37
+  - first:
+      213: -2055183821510084909
+    second: v2SnowFrozen_38
+  - first:
+      213: -4716167918905103553
+    second: v2SnowFrozen_39
+  - first:
+      213: -1870376182325545580
+    second: v2SnowFrozen_40
+  - first:
+      213: -2372638867633976758
+    second: v2SnowFrozen_41
+  - first:
+      213: -3501697740116808356
+    second: v2SnowFrozen_42
+  - first:
+      213: -7128722303898138033
+    second: v2SnowFrozen_43
+  - first:
+      213: 3251274475175039752
+    second: v2SnowFrozen_44
+  - first:
+      213: 9034394184539647168
+    second: v2SnowFrozen_45
+  - first:
+      213: -3211792108514091340
+    second: v2SnowFrozen_46
+  - first:
+      213: 8093361644836951907
+    second: v2SnowFrozen_47
+  - first:
+      213: -1335160470233826782
+    second: v2SnowFrozen_48
+  - first:
+      213: -2699365439118529463
+    second: v2SnowFrozen_49
+  - first:
+      213: 1869542509521571051
+    second: v2SnowFrozen_50
+  - first:
+      213: -2098974491128359136
+    second: v2SnowFrozen_51
+  - first:
+      213: -578915443257432565
+    second: v2SnowFrozen_52
+  - first:
+      213: -7755737010650570673
+    second: v2SnowFrozen_53
+  - first:
+      213: -1344639166443468876
+    second: v2SnowFrozen_54
+  - first:
+      213: -1382725022267421125
+    second: v2SnowFrozen_55
+  - first:
+      213: -6919740333331720227
+    second: v2SnowFrozen_56
+  - first:
+      213: 409719122967395334
+    second: v2SnowFrozen_57
+  - first:
+      213: 5451525913891907899
+    second: v2SnowFrozen_58
+  - first:
+      213: 4740125238720245450
+    second: v2SnowFrozen_59
+  - first:
+      213: 2759329566988540240
+    second: v2SnowFrozen_60
+  - first:
+      213: 6247536064380485629
+    second: v2SnowFrozen_61
+  - first:
+      213: 7126308455547566199
+    second: v2SnowFrozen_62
+  - first:
+      213: 4108401834313095252
+    second: v2SnowFrozen_63
+  - first:
+      213: 997636099640057216
+    second: v2SnowFrozen_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: v2SnowFrozen_0
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 216
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f573e891cd2edb0800000000000000
+      internalID: -4764003453486276823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_1
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 223
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c35471459cdbede0800000000000000
+      internalID: -1302705133587246136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_2
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 194
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daca6d59b0f849dd0800000000000000
+      internalID: -2480200214853014355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_3
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 4
+        width: 689
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc346753f58c4f970800000000000000
+      internalID: 8787869084151071692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_4
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c25873b037bf0910800000000000000
+      internalID: 1805863395396178633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_5
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 212
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693e4dc9332852f10800000000000000
+      internalID: 2244343147500200854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_6
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 206
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063c676bc69535b60800000000000000
+      internalID: 7733623308577850208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_7
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 207
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e46b49279fca3cb0800000000000000
+      internalID: -4883362597790063390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_8
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0411f49b2ea12420800000000000000
+      internalID: 2603553561802511373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 177
+        width: 53
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f92edca684e308f0800000000000000
+      internalID: -575365060296300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_10
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69f950f3e241d8b0800000000000000
+      internalID: -5129244953840846482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_11
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 186
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7817378238a6dcb40800000000000000
+      internalID: 5462139034622194055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_12
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 197
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f6ab968b42a2010800000000000000
+      internalID: 1164783828095102805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_13
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 191
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fda9ca8e913ee6f0800000000000000
+      internalID: -653530338919076362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_14
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 185
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7fa010de237adf0800000000000000
+      internalID: -169110467496970243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_15
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 177
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853eef954a07c8230800000000000000
+      internalID: 3642410049822712664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_16
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 170
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c91bab5f56810640800000000000000
+      internalID: 5044460801749621184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 186
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0627affd2967a50800000000000000
+      internalID: 6518559001342533857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_18
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 181
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18053b10faa1261a0800000000000000
+      internalID: -6817857546935381887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_19
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3faa7f6cd64145980800000000000000
+      internalID: -8551187330747618573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_20
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 175
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d078578b0f28310800000000000000
+      internalID: 1405950708729449836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_21
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 156
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd727c43f8ed4480800000000000000
+      internalID: -8913211955839074872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b9c4e41373508b0800000000000000
+      internalID: -5186678710940689604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_23
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 44
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591af6cfd69b77130800000000000000
+      internalID: 3564521512124785045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_24
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bea243ba33cc870800000000000000
+      internalID: 8704388990207978250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_25
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 46
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b7d6a0ce8741a30800000000000000
+      internalID: 4185102908916595546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 42
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e920bff814c0e5b40800000000000000
+      internalID: 5430791676383396510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_27
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 34
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ee785da40247180800000000000000
+      internalID: -9118627839736287722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271d6a2cabb9bf570800000000000000
+      internalID: 8501559948023878002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_29
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 20
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f7ea224c4a9e1c0800000000000000
+      internalID: -4473863592513470666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_30
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 30
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2fa9751bad9e4d0800000000000000
+      internalID: -3104710012881407253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_31
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 31
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13c5e2d22444f890800000000000000
+      internalID: -7425234969269255393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_32
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 12
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60a371b85441bb70800000000000000
+      internalID: 8912980285267877997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_33
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 37
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c985c592f037900800000000000000
+      internalID: 680904638980463727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_34
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 29
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b8bcc68322eee90800000000000000
+      internalID: -6994615545521009762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_35
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 25
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11528d6928b8e5e70800000000000000
+      internalID: 9105868889582478609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_36
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 33
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b519385040e8f0f0800000000000000
+      internalID: -1082869143419939400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_37
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 35
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77994cc01fef4da70800000000000000
+      internalID: 8850979478944651639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_38
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 35
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6f2c204358a73e0800000000000000
+      internalID: -2055183821510084909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_39
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 19
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b619cd34ecc8eb0800000000000000
+      internalID: -4716167918905103553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_40
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 25
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495722895c61b06e0800000000000000
+      internalID: -1870376182325545580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_41
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a446a4581b21fd0800000000000000
+      internalID: -2372638867633976758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_42
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dac894578776fc0800000000000000
+      internalID: -3501697740116808356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_43
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 20
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a4fbd85d0b11d90800000000000000
+      internalID: -7128722303898138033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_44
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 23
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8035a10c8e8de1d20800000000000000
+      internalID: 3251274475175039752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_45
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 19
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc275205ad906d70800000000000000
+      internalID: 9034394184539647168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_46
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 10
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be5d97181c6d63d0800000000000000
+      internalID: -3211792108514091340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_47
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 18
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36717471985615070800000000000000
+      internalID: 8093361644836951907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_48
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 9
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ab19550ae887de0800000000000000
+      internalID: -1335160470233826782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_49
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94caf5a5f6de98ad0800000000000000
+      internalID: -2699365439118529463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_50
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 20
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec8684d103f1f910800000000000000
+      internalID: 1869542509521571051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_51
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 14
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02710b732d1fed2e0800000000000000
+      internalID: -2098974491128359136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_52
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 3
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0627a9b87747f7f0800000000000000
+      internalID: -578915443257432565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_53
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40a2dcc7461e5490800000000000000
+      internalID: -7755737010650570673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_54
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 14
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b74f056dc1e65de0800000000000000
+      internalID: -1344639166443468876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_55
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 3
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ec4b11be29fcce0800000000000000
+      internalID: -1382725022267421125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_56
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 5
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7d1d544d428ff90800000000000000
+      internalID: -6919740333331720227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_57
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 5
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cf72e1f5d9fa500800000000000000
+      internalID: 409719122967395334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_58
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 5
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b392d5d6fe5b7ab40800000000000000
+      internalID: 5451525913891907899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_59
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 4
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acea8c45ace48c140800000000000000
+      internalID: 4740125238720245450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_60
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05995922f9b1b4620800000000000000
+      internalID: 2759329566988540240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_61
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff37de13f4b3b650800000000000000
+      internalID: 6247536064380485629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_62
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 10
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77876c498cbb5e260800000000000000
+      internalID: 7126308455547566199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_63
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 6
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4589bc873b9f30930800000000000000
+      internalID: 4108401834313095252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: v2SnowFrozen_64
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 10
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dd6263fb058dd00800000000000000
+      internalID: 997636099640057216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      v2SnowFrozen_0: -4764003453486276823
+      v2SnowFrozen_1: -1302705133587246136
+      v2SnowFrozen_10: -5129244953840846482
+      v2SnowFrozen_11: 5462139034622194055
+      v2SnowFrozen_12: 1164783828095102805
+      v2SnowFrozen_13: -653530338919076362
+      v2SnowFrozen_14: -169110467496970243
+      v2SnowFrozen_15: 3642410049822712664
+      v2SnowFrozen_16: 5044460801749621184
+      v2SnowFrozen_17: 6518559001342533857
+      v2SnowFrozen_18: -6817857546935381887
+      v2SnowFrozen_19: -8551187330747618573
+      v2SnowFrozen_2: -2480200214853014355
+      v2SnowFrozen_20: 1405950708729449836
+      v2SnowFrozen_21: -8913211955839074872
+      v2SnowFrozen_22: -5186678710940689604
+      v2SnowFrozen_23: 3564521512124785045
+      v2SnowFrozen_24: 8704388990207978250
+      v2SnowFrozen_25: 4185102908916595546
+      v2SnowFrozen_26: 5430791676383396510
+      v2SnowFrozen_27: -9118627839736287722
+      v2SnowFrozen_28: 8501559948023878002
+      v2SnowFrozen_29: -4473863592513470666
+      v2SnowFrozen_3: 8787869084151071692
+      v2SnowFrozen_30: -3104710012881407253
+      v2SnowFrozen_31: -7425234969269255393
+      v2SnowFrozen_32: 8912980285267877997
+      v2SnowFrozen_33: 680904638980463727
+      v2SnowFrozen_34: -6994615545521009762
+      v2SnowFrozen_35: 9105868889582478609
+      v2SnowFrozen_36: -1082869143419939400
+      v2SnowFrozen_37: 8850979478944651639
+      v2SnowFrozen_38: -2055183821510084909
+      v2SnowFrozen_39: -4716167918905103553
+      v2SnowFrozen_4: 1805863395396178633
+      v2SnowFrozen_40: -1870376182325545580
+      v2SnowFrozen_41: -2372638867633976758
+      v2SnowFrozen_42: -3501697740116808356
+      v2SnowFrozen_43: -7128722303898138033
+      v2SnowFrozen_44: 3251274475175039752
+      v2SnowFrozen_45: 9034394184539647168
+      v2SnowFrozen_46: -3211792108514091340
+      v2SnowFrozen_47: 8093361644836951907
+      v2SnowFrozen_48: -1335160470233826782
+      v2SnowFrozen_49: -2699365439118529463
+      v2SnowFrozen_5: 2244343147500200854
+      v2SnowFrozen_50: 1869542509521571051
+      v2SnowFrozen_51: -2098974491128359136
+      v2SnowFrozen_52: -578915443257432565
+      v2SnowFrozen_53: -7755737010650570673
+      v2SnowFrozen_54: -1344639166443468876
+      v2SnowFrozen_55: -1382725022267421125
+      v2SnowFrozen_56: -6919740333331720227
+      v2SnowFrozen_57: 409719122967395334
+      v2SnowFrozen_58: 5451525913891907899
+      v2SnowFrozen_59: 4740125238720245450
+      v2SnowFrozen_6: 7733623308577850208
+      v2SnowFrozen_60: 2759329566988540240
+      v2SnowFrozen_61: 6247536064380485629
+      v2SnowFrozen_62: 7126308455547566199
+      v2SnowFrozen_63: 4108401834313095252
+      v2SnowFrozen_64: 997636099640057216
+      v2SnowFrozen_7: -4883362597790063390
+      v2SnowFrozen_8: 2603553561802511373
+      v2SnowFrozen_9: -575365060296300040
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

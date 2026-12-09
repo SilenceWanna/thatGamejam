@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad18880e10fb64000bbbdeffa49c0b58, type: 3}
+  m_Name: SpringPuzzleConfig
+  m_EditorClassIdentifier: Assembly-CSharp::MEJA.SpringPuzzleConfig
+  fragments:
+  - id: 0
+    position: {x: 146, y: 200.6}
+    followsCloud: 0
+    icon: {fileID: 21300000, guid: cf614ca9c6c1d474ebcf6ea61982a205, type: 3}
+    note: {fileID: 8300000, guid: 748fdf0bd2b8d40dab9ba01d51f4317d, type: 3}
+  - id: 1
+    position: {x: 1150, y: 300}
+    followsCloud: 0
+    icon: {fileID: 21300000, guid: 329e533cb27074abeac0cb475a7b3ed6, type: 3}
+    note: {fileID: 8300000, guid: 3c9a235f03cac4c6f87ae060fa770673, type: 3}
+  - id: 2
+    position: {x: 800, y: 205}
+    followsCloud: 1
+    icon: {fileID: 21300000, guid: 37946f263b4354d8ca1588d2c53bc4c3, type: 3}
+    note: {fileID: 8300000, guid: 98f333c550f044854bc768a6724c6714, type: 3}
+  - id: 3
+    position: {x: 300, y: 510}
+    followsCloud: 0
+    icon: {fileID: 21300000, guid: 7b8bbf752202c4feeb7432a4cb24c7b2, type: 3}
+    note: {fileID: 8300000, guid: cdb93d21e81044698886127ada68338c, type: 3}
+  correctOrder: 00000000010000000200000003000000
+  maximumHints: 3
+  bpm: 120
+  topMask: {fileID: 21300000, guid: e379c8ba919ab482a868bd815e77042b, type: 3}
+  bottomMask: {fileID: 21300000, guid: faf8d84df98b9474aad990b3d253114a, type: 3}
+  bar: {fileID: 21300000, guid: d64b89ee52cee4ee9ab0dcb9b7cfb0a6, type: 3}
+  slot: {fileID: 21300000, guid: 17e36b191ccaf408ca4fed7609527a49, type: 3}
+  reset: {fileID: 21300000, guid: 4a4d991eb975144e186bd7bada1e83eb, type: 3}
+  menu: {fileID: 21300000, guid: bad0cfd9065ac450ebdb8f2020cbf6a3, type: 3}
+  hintText: {fileID: 21300000, guid: e43774db2927f4ce09c6da8a69f997c3, type: 3}
+  hintTops:
+  - {fileID: 21300000, guid: 63c8c1c96b2074513a462809941346b8, type: 3}
+  - {fileID: 21300000, guid: c18ace8dd606e432b91621b80366eab0, type: 3}
+  - {fileID: 21300000, guid: 5b4a6cda2100f4c508a36bb89c8448c0, type: 3}
+  - {fileID: 21300000, guid: 695079c4bf471496aa4788700cc5ea2e, type: 3}
+  glassAmbience: {fileID: 8300000, guid: 9edc46e2a705a495a83ce460f0c06c56, type: 3}
+  waterAmbience: {fileID: 8300000, guid: 2252fa5f02c56499dadd28062c893763, type: 3}
+  windAmbience: {fileID: 8300000, guid: 5cd3ded4bf96a4b0c82fcbefca043a80, type: 3}
+  mainTheme: {fileID: 8300000, guid: 7a7428a03bf6341b4aaf27dd3ef955d9, type: 3}
+  hint: {fileID: 8300000, guid: 9082dd4dcc360436c8d28e0b1c62c2df, type: 3}
+  fullMelody: {fileID: 8300000, guid: 7ad5031b51785499baeebfc808ff95da, type: 3}
+  scan: {fileID: 8300000, guid: 86b585a77455540d8b8b324896c07a5b, type: 3}
+  collect: {fileID: 8300000, guid: 2e7c2d5c3d26f4d64a8f377f30aa94a0, type: 3}
+  pickUp: {fileID: 8300000, guid: 4cb287677f5714bad972b0e88cea3ab7, type: 3}
+  place: {fileID: 8300000, guid: 9126d014b078c434ea211b4af6a19dbe, type: 3}
+  remove: {fileID: 8300000, guid: 80045fdae2b56488e833bc4e9c1ac061, type: 3}
+  cancel: {fileID: 8300000, guid: c73540d179dd1450b8b0b9d94cac6997, type: 3}
+  confirm: {fileID: 8300000, guid: a130c6454682f40b48bc564e0ffc69af, type: 3}
+  hintClick: {fileID: 8300000, guid: 0242ef467f145454282970503584f9a1, type: 3}
+  hintDenied: {fileID: 8300000, guid: 53c297a0d74a140bdba671008ee8b45c, type: 3}
+  wrong: {fileID: 8300000, guid: 70b55b1d28b1846b987f5ebacd07d607, type: 3}
+  correct: {fileID: 8300000, guid: 1f89921e4e8dd4f1eaee0e23d134eb5e, type: 3}
+  click: {fileID: 8300000, guid: 9b4327fa62c50441f83bd571608d36be, type: 3}
+  backgroundRestored: {fileID: 21300000, guid: 84cf911a648544196aad4b00fd5f9a37, type: 3}
+  midgroundRestored: {fileID: 21300000, guid: 45f6498f1537446fcb16f4906d1a63d4, type: 3}
+  treeRestored: {fileID: 21300000, guid: cd444425b0f0e4bea966f5d384e01901, type: 3}
+  archRestored: {fileID: 21300000, guid: e19485000a72d44beb5d038c3fe4e638, type: 3}
+  nestRestored: {fileID: 21300000, guid: 9a96fca9ebdb9461486f50a9575fddb2, type: 3}
+  flowersRestored: {fileID: 21300000, guid: 3e2284a3b778f4364980da0682f16811, type: 3}
+  groundRestored: {fileID: 21300000, guid: 0a366b2a5a1fa467a93059fad7494b5c, type: 3}
