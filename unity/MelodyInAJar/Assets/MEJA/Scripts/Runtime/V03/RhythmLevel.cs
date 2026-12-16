@@ -217,7 +217,7 @@ namespace MEJA.V03
         /// <summary>音频结束后结算全部未命中节点并解锁自由演奏。</summary>
         private void Complete()
         {
-            finished=true; clock.Stop(); spectrum.Clear(); player.linearVelocity=Vector2.zero;
+            finished=true; clock.Stop(); analyzer.Stop(); spectrum.Clear(); player.linearVelocity=Vector2.zero;
             for(int i=0;i<results.Length;i++) if(results[i]==BeatResult.Pending) { results[i]=BeatResult.Miss; miss++; markers[i].enabled=false; }
             ModeProgress.CompleteRhythm(hit,miss);
             ui.Panel("结算底板",0,0,650,260,new Color(.04f,.1f,.13f,.96f));

@@ -33,9 +33,9 @@ namespace MEJA.V03
                 float progress = (float)i / (count - 1);
                 float bandIndex = progress * (bands.Length - 1);
                 int index = Mathf.Min(Mathf.FloorToInt(bandIndex), bands.Length - 2);
-                // 平滑压缩强音而不是直接截断，使接近最大高度的峰值仍有区别。
-                float strength = Mathf.Max(0f, SmoothBand(bands, index, bandIndex - index) * gain);
-                float amplitude = (1f - Mathf.Exp(-2f * strength)) * height;
+                // 方案 A 已经将分贝转换为 0–1 的高度。默认直接使用该高度，避免再次压缩。
+                float strength = SmoothBand(bands, index, bandIndex - index);
+                float amplitude = Mathf.Clamp01(strength * gain) * height;
                 float x = Mathf.Lerp(left, right, progress);
                 upperLine.SetPosition(i, new Vector3(x, centerY + amplitude, .01f));
                 lowerLine.SetPosition(i, new Vector3(x, centerY - amplitude, .01f));
@@ -62,16 +62,22 @@ namespace MEJA.V03
             return line;
         }
 
-        // 对相邻频段做 Catmull-Rom 插值；显示时只限制负值，避免频谱倒置。
+        // 单调三次插值穿过每个频段。相邻段斜率变号时水平收尾，避免在两点之间冒出额外的峰。
         private static float SmoothBand(float[] bands, int index, float t)
         {
             float a = bands[Mathf.Max(0, index - 1)];
             float b = bands[index];
             float c = bands[index + 1];
             float d = bands[Mathf.Min(bands.Length - 1, index + 2)];
-            return .5f * ((2f * b) + (-a + c) * t +
-                (2f * a - 5f * b + 4f * c - d) * t * t +
-                (-a + 3f * b - 3f * c + d) * t * t * t);
+            float incoming = Tangent(b - a, c - b);
+            float outgoing = Tangent(c - b, d - c);
+            float u = 1f - t;
+            return b + (c - b) * t * t * (3f - 2f * t) + t * u * (u * incoming - t * outgoing);
+        }
+
+        private static float Tangent(float left, float right)
+        {
+            return left * right <= 0 ? 0 : 2f * left * right / (left + right);
         }
     }
 }

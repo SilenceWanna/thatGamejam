@@ -41,17 +41,18 @@ run_check() {
 }
 
 run_check config MEJA.Editor.V03SelfCheck.RunBatch MEJA_V03_SELF_CHECK_PASSED
-run_check structure GrayboxQuickCheck.Run MEJA_V03_MENU_VERIFIED
+run_check structure GrayboxBatchCheck.Structure MEJA_V03_MENU_VERIFIED
 if [[ "$mode" == "--full" ]]; then
-  run_check spectrum-curve GrayboxSpectrumCurveCheck.Run MEJA_V03_SPECTRUM_CURVE_VERIFIED
-  run_check idle GrayboxIdleCheck.Run MEJA_V03_IDLE_VERIFIED
-  run_check physics GrayboxPhysicsSpectrumCheck.Run MEJA_V03_PHYSICS_VERIFIED
-  run_check timbre GrayboxTimbreCheck.Run MEJA_V03_TIMBRE_SIGNAL_VERIFIED
-  run_check mute GrayboxMuteSpectrumCheck.Run MEJA_V03_MUTE_VOLUME_SPECTRUM_VERIFIED
-  run_check keyboard KeyboardInputCheck.Run MEJA_KEYBOARD_INPUT_VERIFIED
-  run_check late-cue GrayboxLateCueCheck.Run MEJA_V03_LATE_CUE_VERIFIED
-  run_check return-route GrayboxReturnRouteCheck.Run MEJA_V03_RETURN_ROUTE_VERIFIED
-  run_check late-switch-route GrayboxLateSwitchRouteCheck.Run MEJA_V03_LATE_SWITCH_ROUTE_VERIFIED
-  run_check three-rounds GrayboxThreeRoundsCheck.Run MEJA_V03_THREE_ROUNDS_VERIFIED
+  run_check profile-a GrayboxProfileACheck.Run MEJA_V03_PROFILE_A_VERIFIED
+  run_check spectrum-curve GrayboxBatchCheck.Curve MEJA_V03_SPECTRUM_CURVE_VERIFIED
+  run_check idle GrayboxBatchCheck.Idle MEJA_V03_IDLE_VERIFIED
+  run_check physics GrayboxBatchCheck.Physics MEJA_V03_PHYSICS_VERIFIED
+  run_check timbre GrayboxBatchCheck.Timbre MEJA_V03_TIMBRE_SIGNAL_VERIFIED
+  run_check mute GrayboxBatchCheck.Mute MEJA_V03_MUTE_VOLUME_SPECTRUM_VERIFIED
+  run_check keyboard GrayboxBatchCheck.Keyboard MEJA_KEYBOARD_INPUT_VERIFIED
+  run_check late-cue GrayboxBatchCheck.LateCue MEJA_V03_LATE_CUE_VERIFIED
+  run_check return-route GrayboxBatchCheck.ReturnRoute MEJA_V03_RETURN_ROUTE_VERIFIED
+  run_check late-switch-route GrayboxBatchCheck.LateSwitchRoute MEJA_V03_LATE_SWITCH_ROUTE_VERIFIED
+  run_check three-rounds GrayboxBatchCheck.ThreeRounds MEJA_V03_THREE_ROUNDS_VERIFIED
 fi
 echo "全部所选测试已通过。日志：$result_directory"

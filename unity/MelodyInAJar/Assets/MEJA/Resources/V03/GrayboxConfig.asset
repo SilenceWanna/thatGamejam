@@ -59,7 +59,7 @@ MonoBehaviour:
   undergroundMinPreviewSeconds: 1.5
   undergroundMinCueSpacingSeconds: 0.5
   undergroundTravelBufferSeconds: 0.1
-  spectrumGain: 1.25
+  spectrumGain: 1
   spectrumHeight: 3.2
   rhythmCameraHeight: 0
   nodes:

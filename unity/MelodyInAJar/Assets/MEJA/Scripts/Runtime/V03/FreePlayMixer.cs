@@ -27,6 +27,9 @@ namespace MEJA.V03
         private Voice[] voices;
         private int voiceCount=1, solo=-1, displayedPresetVoice;
         private SpectrumAnalyzer analyzer;
+        // 频谱位于声部面板上沿和难度按钮之间，强音时也保留按键间距。
+        private const float BarBaseY = 161f;
+        private const float BarRange = 70f;
         private readonly Image[] spectrumBars=new Image[SpectrumAnalyzer.BandCount];
         private LineRenderer eqLine;
         private Text voiceCountLabel, voiceSelectionHint;
@@ -181,8 +184,8 @@ namespace MEJA.V03
             analyzer.Update(Time.deltaTime);
             for(int i=0;i<spectrumBars.Length;i++)
             {
-                RectTransform rect=spectrumBars[i].rectTransform; float height=4f+analyzer.Bands[i]*90f;
-                rect.sizeDelta=new Vector2(12,height); rect.anchoredPosition=new Vector2(-310+i*20,185+height*.5f);
+                RectTransform rect=spectrumBars[i].rectTransform; float height=4f+analyzer.Bands[i]*BarRange;
+                rect.sizeDelta=new Vector2(12,height); rect.anchoredPosition=new Vector2(-310+i*20,BarBaseY+height*.5f);
             }
         }
 
@@ -193,9 +196,9 @@ namespace MEJA.V03
             ui.Button("单声部","Easy 1",-280,265,130,40,()=>SelectDifficulty(DifficultyTier.Easy));
             ui.Button("双声部","Middle 2",-130,265,130,40,()=>SelectDifficulty(DifficultyTier.Middle));
             ui.Button("四声部","Hard 4",20,265,130,40,()=>SelectDifficulty(DifficultyTier.Hard));
-            ui.Label("频谱说明","实时频谱  ·  低频 → 高频",0,155,800,30,18);
+            ui.Label("频谱说明","实时频谱  ·  125 Hz → 16 kHz",0,138,800,28,18);
             for(int i=0;i<spectrumBars.Length;i++)
-                spectrumBars[i]=ui.Panel("频段 "+(i+1),-310+i*20,190,12,8,Color.HSVToRGB(Mathf.Lerp(0f,.76f,(float)i/(spectrumBars.Length-1)),.75f,1f));
+                spectrumBars[i]=ui.Panel("频段 "+(i+1),-310+i*20,BarBaseY+2,12,4,Color.HSVToRGB(Mathf.Lerp(0f,.76f,(float)i/(spectrumBars.Length-1)),.75f,1f));
             for(int i=0;i<voices.Length;i++)
             {
                 int index=i; float x=-450+i*300;

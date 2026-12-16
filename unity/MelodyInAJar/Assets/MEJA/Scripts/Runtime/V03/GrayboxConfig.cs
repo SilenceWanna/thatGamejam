@@ -67,8 +67,8 @@ namespace MEJA.V03
         public float undergroundTravelBufferSeconds = .1f;
         public BeatNodeData[] nodes;
         [Header("背景频谱曲线")]
-        [Tooltip("频谱曲线视觉灵敏度，只影响画面，不修改音量")]
-        public float spectrumGain = 1.25f;
+        [Tooltip("方案 A 的高度倍率。1 保留原始比例，超出最大高度时限幅，只影响画面")]
+        public float spectrumGain = 1f;
         [Tooltip("频谱曲线离地面中轴的最大距离")]
         public float spectrumHeight = 3.2f;
         [Tooltip("跑图摄像机相对地面中轴的高度；0 表示地面位于画面正中")]

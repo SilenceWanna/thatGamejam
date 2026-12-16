@@ -34,6 +34,7 @@ public static class GrayboxPhysicsSpectrumCheck
                 foreach(float value in analyzer.Bands) peak=Mathf.Max(peak,value);
                 if(EditorApplication.timeSinceStartup<waitUntil) return;
                 input.Move=0;
+                if (!(peak > .05f && peak <= 1f)) throw new Exception("跑图音乐的方案 A 峰值异常: "+peak);
                 if(player.position.x-xStart<7f) throw new Exception("Player did not walk across terrain: "+player.position);
                 if(Math.Abs(player.position.y-terrain.Height(GrayboxArea.Surface,player.position.x))>.18f) throw new Exception("Player left surface: "+player.position);
                 var current=terrain.SurfaceCollider.points; if(current.Length!=originalPoints.Length) throw new Exception("Collision geometry changed");

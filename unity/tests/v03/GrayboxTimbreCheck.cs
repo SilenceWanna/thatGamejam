@@ -37,9 +37,8 @@ public static class GrayboxTimbreCheck
                     AudioListener.GetSpectrumData(fft,0,FFTWindow.Hanning); int lowBin=Mathf.RoundToInt(200f/(AudioSettings.outputSampleRate*.5f)*fft.Length);
                     int highBin=Mathf.RoundToInt(5000f/(AudioSettings.outputSampleRate*.5f)*fft.Length);
                     for(int i=-2;i<=2;i++) { low+=fft[Mathf.Clamp(lowBin+i,0,fft.Length-1)]; high+=fft[Mathf.Clamp(highBin+i,0,fft.Length-1)]; }
-                    float top=AudioSettings.outputSampleRate*.5f;
-                    int lowBand=Mathf.Clamp(Mathf.FloorToInt(Mathf.Log(200f/30f)/Mathf.Log(top/30f)*SpectrumAnalyzer.BandCount),0,SpectrumAnalyzer.BandCount-1);
-                    int highBand=Mathf.Clamp(Mathf.FloorToInt(Mathf.Log(5000f/30f)/Mathf.Log(top/30f)*SpectrumAnalyzer.BandCount),0,SpectrumAnalyzer.BandCount-1);
+                    // 先求最近 FFT 频点的实际频率，再按方案 A 固定的 125 Hz–16 kHz 边界查段。
+                    int lowBand=BandAtBin(lowBin), highBand=BandAtBin(highBin);
                     vLow+=analyzer.Bands[lowBand]; vHigh+=analyzer.Bands[highBand];
                     count++;
                 }
@@ -58,5 +57,11 @@ public static class GrayboxTimbreCheck
             }
         } catch(Exception e) { Debug.LogException(e); SessionState.SetBool(Active,false); EditorApplication.Exit(1); }
     }
+    static int BandAtBin(int bin)
+    {
+        double hz = bin * AudioSettings.outputSampleRate / 2048.0;
+        return (int)Math.Floor(Math.Log(hz / 125) / Math.Log(128) * 32);
+    }
+
     static void StartPreset(TimbrePreset preset) { source.Stop(); mixer.SetPreset(0,preset); mixer.Trigger(0); low=high=vLow=vHigh=0; count=0; start=EditorApplication.timeSinceStartup; }
 }

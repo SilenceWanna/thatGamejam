@@ -88,12 +88,11 @@ public static class GrayboxSpectrumCurveCheck
                 analyzer.Update(Time.deltaTime);
                 visual.Draw(axis, analyzer.Bands, 1, 2.4f);
                 if (EditorApplication.timeSinceStartup - started < 1.5) return;
-                float nyquist = AudioSettings.outputSampleRate * .5f;
-                int low = Mathf.Clamp(Mathf.FloorToInt(Mathf.Log(200f / 30f) / Mathf.Log(nyquist / 30f) * SpectrumAnalyzer.BandCount), 0, SpectrumAnalyzer.BandCount - 1);
-                int high = Mathf.Clamp(Mathf.FloorToInt(Mathf.Log(5000f / 30f) / Mathf.Log(nyquist / 30f) * SpectrumAnalyzer.BandCount), 0, SpectrumAnalyzer.BandCount - 1);
-                if (analyzer.Bands[low] < .05f || analyzer.Bands[high] < .05f) throw new Exception("低频和高频分析无响应");
-                if (Mathf.Max(analyzer.Bands[low], analyzer.Bands[high]) <= 1.01f)
-                    throw new Exception("强音频段被提前裁剪，无法区分峰值");
+                int low = BandForTone(200), high = BandForTone(5000);
+                foreach (float value in analyzer.Bands)
+                    if (!(value >= 0 && value <= 1)) throw new Exception("方案 A 高度超出 0–1");
+                if (analyzer.Bands[low] < .82f || analyzer.Bands[high] < .82f)
+                    throw new Exception($"双频未落入对应频段，低频 {low}/{analyzer.Bands[low]} 高频 {high}/{analyzer.Bands[high]}");
                 int intervals = (lines[0].positionCount - 1) / (SpectrumAnalyzer.BandCount - 1);
                 if (intervals < 4) throw new Exception("曲线插值不足");
                 Vector3 top = lines[0].GetPosition(low * intervals), bottom = lines[1].GetPosition(low * intervals);
@@ -106,14 +105,24 @@ public static class GrayboxSpectrumCurveCheck
                 if (Math.Abs(lines[0].GetPosition(0).x) > .001f || Math.Abs(lines[0].GetPosition(lines[0].positionCount - 1).x - 16) > .001f)
                     throw new Exception("频谱未固定在路径起点和终点");
                 var strongBands = new float[SpectrumAnalyzer.BandCount];
-                strongBands[10] = 1.2f;
-                strongBands[11] = 1.5f;
-                strongBands[12] = 1.2f;
+                strongBands[10] = .8f;
+                strongBands[11] = 1f;
+                strongBands[12] = .8f;
                 visual.Draw(axis, strongBands, displayConfig.spectrumGain, displayConfig.spectrumHeight);
-                float lowerPeak = lines[0].GetPosition(10 * intervals).y;
-                float higherPeak = lines[0].GetPosition(11 * intervals).y;
-                if (higherPeak - lowerPeak < .01f || higherPeak >= displayConfig.spectrumHeight)
-                    throw new Exception("强峰被截成平顶或达到最大边界");
+                for (int b = 0; b < strongBands.Length; b++)
+                {
+                    float peak = lines[0].GetPosition(b * intervals).y;
+                    if (Math.Abs(peak - strongBands[b] * displayConfig.spectrumHeight) > .001f)
+                        throw new Exception("频段高度偏离方案 A");
+                    if (b == 0) continue;
+                    for (int j = 1; j < intervals; j++)
+                    {
+                        float y = lines[0].GetPosition(b * intervals - j).y / displayConfig.spectrumHeight;
+                        if (y < Math.Min(strongBands[b-1], strongBands[b]) - .001f ||
+                            y > Math.Max(strongBands[b-1], strongBands[b]) + .001f)
+                            throw new Exception("曲线插值产生额外峰谷");
+                    }
+                }
                 var markers = Field<List<LineRenderer>>(level, "markers");
                 var clock = Field<RhythmClock>(level, "clock");
                 if (clock.SongTime < 1 || clock.SongTime > 3.8 || !markers[1].enabled)
@@ -181,6 +190,13 @@ public static class GrayboxSpectrumCurveCheck
             SessionState.SetBool(Active, false);
             EditorApplication.Exit(1);
         }
+    }
+
+    private static int BandForTone(double hz)
+    {
+        double width = AudioSettings.outputSampleRate / 2048.0;
+        double center = Math.Round(hz / width) * width;
+        return (int)Math.Floor(Math.Log(center / 125) / Math.Log(128) * 32);
     }
 
     private static T Field<T>(object instance, string name) where T : class =>

@@ -1,68 +1,104 @@
+using System;
+using MEJA.AudioLab;
 using UnityEngine;
 
 namespace MEJA.V03
 {
-    /// <summary>将当前音源的 FFT 频谱合并成对数分布的频段，并随时间平滑。</summary>
+    /// <summary>
+    /// 正式游戏与 Audio Lab 共用同一套 Hann 变换和方案 A 的高度计算。
+    /// 跑图只观察音乐，自由演奏观察静音、独奏和滤波处理后的混音。
+    /// </summary>
     public sealed class SpectrumAnalyzer
     {
-        public const int BandCount = 32;
-        private readonly AudioSource[] sources;
-        private readonly float[] samples = new float[1024];
-        private readonly float[] bands = new float[BandCount];
-        private readonly float[] targets = new float[BandCount];
-        private readonly bool listenerMix;
-        private readonly bool allowOverrange;
-        public float[] Bands => bands;
+        public const int BandCount = ProfileABands.Count;
+        private const int MaxCatchUpTicks = 6;
+        private readonly SpectrumCapture capture;
+        private readonly HannSpectrum fft = new HannSpectrum();
+        private readonly float[] window = new float[HannSpectrum.Size];
+        private ProfileABands profile;
+        private int sampleRate;
+        private long origin;
+        private long lastTick;
+        private long tickSize;
+        private int catchUpLimit;
+        public float[] Bands => profile.Heights;
 
-        public SpectrumAnalyzer(params AudioSource[] audioSources) { sources = audioSources; }
-        private SpectrumAnalyzer(bool useListenerMix) { listenerMix=useListenerMix; }
-        private SpectrumAnalyzer(AudioSource source, bool retainOverrange)
-        { sources=new[] { source }; allowOverrange=retainOverrange; }
-
-        /// <summary>自由演奏读取最终混音，使音量、静音和音色滤波都反映在频谱中。</summary>
-        public static SpectrumAnalyzer ForListenerMix() => new SpectrumAnalyzer(true);
-
-        /// <summary>跑图保留超过 1 的频谱强度，避免强音被截成相同高度。</summary>
-        public static SpectrumAnalyzer ForSpectrumCurve(AudioSource source) => new SpectrumAnalyzer(source,true);
-
-        /// <summary>读取正在播放的各声部；结果只供显示，永不修改碰撞地形。</summary>
-        public void Update(float deltaTime)
+        private SpectrumAnalyzer(GameObject owner)
         {
-            System.Array.Clear(targets,0,targets.Length);
-            if (listenerMix)
-            {
-                AudioListener.GetSpectrumData(samples,0,FFTWindow.BlackmanHarris);
-                Accumulate(1f);
-            }
-            else if (sources != null)
-            foreach (AudioSource source in sources)
-            {
-                if (source == null || !source.isPlaying || source.mute || source.volume<=0f) continue;
-                source.GetSpectrumData(samples,0,FFTWindow.BlackmanHarris);
-                Accumulate(source.volume);
-            }
-            float blend = 1f - Mathf.Exp(-Mathf.Max(0f,deltaTime) * 9f);
-            for (int i = 0; i < bands.Length; i++)
-            {
-                float target=allowOverrange ? targets[i] : Mathf.Clamp01(targets[i]);
-                bands[i]=Mathf.Lerp(bands[i],target,blend);
-            }
+            if (!owner.TryGetComponent(out SpectrumCapture input))
+                input = owner.AddComponent<SpectrumCapture>();
+            capture = input;
+            ResetClock(AudioSettings.outputSampleRate);
         }
 
-        private void Accumulate(float volume)
+        /// <summary>仅绑定当前场景的监听器，离开演奏台时采样缓存随场景释放。</summary>
+        public static SpectrumAnalyzer ForListenerMix()
         {
-            float nyquist = AudioSettings.outputSampleRate * .5f;
-            if(nyquist<=0f) return;
-            for (int band = 0; band < BandCount; band++)
+            var listener = UnityEngine.Object.FindAnyObjectByType<AudioListener>();
+            if (listener == null) throw new InvalidOperationException("自由演奏场景缺少 AudioListener。");
+            return new SpectrumAnalyzer(listener.gameObject);
+        }
+
+        /// <summary>跑图的 BGM 和判定时钟照常运行，切到地下时沿用同一条频谱。</summary>
+        public static SpectrumAnalyzer ForSpectrumCurve(AudioSource music) => new SpectrumAnalyzer(music.gameObject);
+
+        /// <summary>更换输出设备后重新计算频段边界，不将旧采样率的声音拼进新窗口。</summary>
+        private void ResetClock(int rate)
+        {
+            sampleRate = rate;
+            origin = capture.Samples;
+            lastTick = 0;
+            profile = new ProfileABands(rate > 0 ? rate : 48000);
+            if (rate <= 0) return;
+            // 时间用千分之一个采样间隔表示，避免 44.1 kHz 下累积取整误差。
+            tickSize = (long)ProfileABands.RefreshMs * rate;
+            int history = SpectrumCapture.Capacity - HannSpectrum.Size - HannSpectrum.Hop;
+            catchUpLimit = Math.Clamp((int)(history * 1000L / tickSize), 1, MaxCatchUpTicks);
+        }
+
+        /// <summary>
+        /// 以混音帧数为时钟，每 33 ms 选取最近完成的 512 点步长窗口。
+        /// 只计算方案 A 会用到的窗。帧率较低时补算显示帧，长时间卡顿后跳过过期音频。
+        /// </summary>
+        public void Update(float deltaTime)
+        {
+            bool paused = AudioListener.pause || deltaTime <= 0;
+            capture.Suspended = paused;
+            if (paused) return;
+            ReadAvailable(AudioSettings.outputSampleRate);
+        }
+
+        /// <summary>结算后不再采集音乐，避免停留在结算页时继续处理静音。</summary>
+        public void Stop()
+        {
+            capture.Suspended = true;
+            Array.Clear(Bands, 0, BandCount);
+        }
+
+        private void ReadAvailable(int rate)
+        {
+            if (rate != sampleRate) ResetClock(rate);
+            if (rate <= 0) return;
+
+            long elapsed = capture.Samples - origin;
+            // 取满足 floor(tick × 每帧采样数) ≤ elapsed 的最大序号，与实验页的取整方向一致。
+            long latestTick = ((elapsed + 1) * 1000 - 1) / tickSize;
+            // 高采样率下只回补缓存还能容纳的整窗。
+            if (latestTick - lastTick > catchUpLimit)
             {
-                float lowHz = 30f * Mathf.Pow(Mathf.Max(31f,nyquist) / 30f,(float)band / BandCount);
-                float highHz = 30f * Mathf.Pow(Mathf.Max(31f,nyquist) / 30f,(float)(band+1) / BandCount);
-                int first = Mathf.Clamp(Mathf.FloorToInt(lowHz / nyquist * samples.Length),0,samples.Length-1);
-                int last = Mathf.Clamp(Mathf.CeilToInt(highHz / nyquist * samples.Length),first+1,samples.Length);
-                float peak = 0f;
-                for (int i = first; i < last; i++) peak = Mathf.Max(peak,samples[i]);
-                float strength=Mathf.Sqrt(peak * volume) * 5f;
-                targets[band] += allowOverrange ? strength : Mathf.Clamp01(strength);
+                long skipped = latestTick - lastTick - catchUpLimit;
+                profile.Advance(null, skipped * (double)ProfileABands.RefreshMs);
+                lastTick += skipped;
+            }
+
+            while (lastTick < latestTick)
+            {
+                long at = (lastTick + 1) * tickSize / 1000;
+                long end = at / HannSpectrum.Hop * HannSpectrum.Hop;
+                if (!capture.TryCopyWindow(origin, origin + end, window)) break;
+                fft.Measure(window, window.Length, false);
+                profile.Advance(fft.Magnitudes, ProfileABands.RefreshMs);
+                lastTick++;
             }
         }
     }
